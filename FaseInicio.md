@@ -1,6 +1,6 @@
 # Identificación de Riesgos del proyecto:
 
-[Identificación de Riesgos](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202514-Frontend-Grupo10/wiki/Identificaci%C3%B3n-de-Riesgos)
+[Identificación de Riesgos](https://github.com/maycolan/Fronted-AppRecetario/wiki/Identificaci%C3%B3n-de-Riesgos)
 
 
 # Evidencia Planning Poker:
