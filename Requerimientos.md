@@ -103,3 +103,16 @@ A continuación, se detallan las actividades necesarias para el desarrollo de es
 |------------------------------------|-------|
 | **Total Horas Asignadas al Sprint**| 46,6  |
 | **Velocidad del Sprint**           | 43    |
+
+## Ejemplo de HU en JIRA
+
+<img width="1261" height="930" alt="image" src="https://github.com/user-attachments/assets/fadce48f-9af2-49ce-b153-0e5e30c5660d" />
+
+<img width="1259" height="832" alt="image" src="https://github.com/user-attachments/assets/1961c47e-c8de-4c7e-8f9c-b21c9f5dbae0" />
+
+<img width="1245" height="874" alt="image" src="https://github.com/user-attachments/assets/915e97dc-0824-4136-b891-134ce6a390d0" />
+
+<img width="1247" height="861" alt="image" src="https://github.com/user-attachments/assets/9caf5a97-2f24-4061-905d-618e4682b95e" />
+
+
+
